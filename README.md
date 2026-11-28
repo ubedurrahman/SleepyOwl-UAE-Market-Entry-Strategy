@@ -1,7 +1,9 @@
 #### ☕ Sleepy Owl Coffee: UAE Market-Entry & Go-To-Market Strategy
 
 **Author:** Md Ubed Ur Rahman
+
 **Target Geography:** United Arab Emirates (Dubai & Abu Dhabi) — GCC Expansion Springboard
+
 **Deliverable:** 10-Slide Consulting Strategy Deck (SleepyOwl_UAE_Market_Entry_Strategy.pdf & .pptx) 
 
 #### 🎯 Executive Summary & Strategic Recommendation
